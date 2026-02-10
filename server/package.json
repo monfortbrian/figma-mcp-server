@@ -1,0 +1,23 @@
+{
+  "name": "figma-tokens-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP server for Figma design tokens",
+  "main": "index.js",
+  "bin": {
+    "figma-tokens-mcp": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "figma",
+    "design-tokens",
+    "mcp"
+  ],
+  "author": "Monfort Brian N.",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0"
+  }
+}
